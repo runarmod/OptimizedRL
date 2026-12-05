@@ -21,7 +21,7 @@ numpy_seed: 5
 load: False
 load_path: "params/k4g2v0ol.yaml"
 
-device: "cuda"
+device: "cpu"
 
 scip:
   verbose: false
